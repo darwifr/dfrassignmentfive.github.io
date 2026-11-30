@@ -1,0 +1,319 @@
+body {
+  background-color: #ebf1ff;
+  color: #231d1a;
+  font-family: 'Figtree', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #a0af84;
+  color: #231d1a;
+  padding: 5px 15px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.logo img {
+  width: 60px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.navbar-burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 52px;
+    height: 35px;
+    padding: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar-burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #688f84;
+}
+
+.navbar-menu {   
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 160px;
+    background-color: #c2ded4;
+    flex-direction: column;
+    box-shadow: 2px 4px 6px rgb(0 0 0 / .15);
+    z-index: 10;
+}
+
+.navbar-menu.is-active {
+    display: flex;
+}
+
+.navbar-start {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-item {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #231d1a;
+}
+
+.navbar-item:hover {
+  background-color: #c2ded4;
+  color: #231d1a;
+  text-decoration: underline;
+}
+
+.button {
+  background-color: #688f84;
+  color: #ebf1ff;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+.button:hover,
+.button:focus {
+    background-color: white;
+    color: #231d1a;
+    border-color: #231d1a;
+}
+
+.what {
+    background-color: #c2ded4;
+    display: flex;
+    flex-direction: column;
+    color: #231d1a;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+        box-shadow: 2px 4px 6px 4px rgb(0 0 0 / .15);
+}
+
+.concerns {
+    background-color: #c2ded4;
+    display: flex;
+    flex-direction: column;
+    color: #231d1a;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+        box-shadow: 2px 4px 6px 4px rgb(0 0 0 / .15);
+}
+
+.resources {
+    background-color: #c2ded4;
+    display: flex;
+    flex-direction: column;
+    color: #231d1a;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+        box-shadow: 2px 4px 6px 4px rgb(0 0 0 / .15);
+}
+
+.contact {
+    background-color: #c2ded4;
+    display: flex;
+    flex-direction: column;
+    color: #231d1a;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+        box-shadow: 2px 4px 6px 4px rgb(0 0 0 / .15);
+}
+
+.card {
+    background-color: #ebf1ff;
+    display: flex;
+    flex-direction: column;
+    color: #231d1a;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+        box-shadow: 2px 4px 6px 4px rgb(0 0 0 / .15);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+form input {
+    text-align: start;
+    width: 100%;
+    outline: 1px solid transparent;
+    transition: outline-color 0.3s ease; 
+}
+
+form input:hover,
+form input:focus {
+    outline-color: #668f80;
+}
+
+a {
+    color: #231d1a;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #688f84;
+}
+
+.map {
+    display: grid;
+    margin: 10px;
+}
+
+.map img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+.map:hover {
+    animation: pop 0.4s ease;
+}
+
+
+@keyframes pop {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.5);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+h1, h3 {
+    font-weight: 100;
+    font-family: "Climate Crisis", sans-serif;
+}
+
+h1 {
+    font-size: 28px; 
+}
+h3 {
+    font-size: 20px; 
+}
+
+footer {
+    background-color: #a0af84;
+    color: #231d1a;
+    margin-top: 30px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 10px;
+}
+
+.footer-content img {
+    width: 60px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.footer {
+    color: #231d1a;
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+
+    .navbar-brand {
+        width: auto;
+    }
+
+    .navbar-burger {
+        display: none;
+    }
+
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .navbar-menu {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        background: none;
+        box-shadow: none;
+    }
+
+    .navbar-start {
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .navbar-item {
+        padding: 10px;
+        text-decoration: none;
+        color: #231d1a;
+    }
+
+    .map {
+        grid-column: 1 / -1;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .map img {
+        width: 100%;
+        height: auto;
+        max-height: 600px;
+        object-fit: contain;
+        display: block;
+    }
+}
